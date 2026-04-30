@@ -1,0 +1,104 @@
+# CodeIgniter 4 specific files
+/vendor/
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/debugbar/*
+!/writable/cache/index.html
+!/writable/logs/index.html
+!/writable/session/index.html
+
+# Uploaded files (arsip)
+/writable/uploads/*
+!/writable/uploads/index.html
+!/writable/uploads/.htaccess
+
+# Environment files
+.env
+.env.backup
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# OS files
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Composer
+composer.phar
+composer.lock
+/vendor/
+
+# Node modules (if using npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build files
+/public/build/
+/public/hot
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Database dumps
+*.sql.gz
+*.sql.zip
+backup_*.sql
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# Log files
+*.log
+error_log
+access_log
+
+# PHP specific
+*.cache
+.phpunit.result.cache
+
+# Testing
+/tests/_output/*
+/tests/_support/_generated
+
+# Documentation build
+/docs/_build/
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Sensitive information
+/config/production/
+secrets.txt
+credentials.txt
+passwords.txt
+
+# Custom
+generate_key_backup.php
