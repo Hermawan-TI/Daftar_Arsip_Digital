@@ -102,7 +102,7 @@ Akses aplikasi di: `http://localhost/Daftar_Arsip_digital/public/`
 
 | Username | Password | Role |
 |----------|----------|------|
-| admin | admin123 | Super Admin |
+| admin | Bidangarsip123 | Super Admin |
 
 Akses panel admin: `http://localhost/Daftar_Arsip_digital/public/admin/login`
 
